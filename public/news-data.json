@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-05T09:39:08.300Z",
+  "lastUpdated": "2026-12-06T09:19:49.825Z",
   "news": [
     {
-      "id": "ai-fallback-1796463542137",
+      "id": "ai-fallback-1796548783635",
       "topic": "AI",
       "title": "AI News Update",
       "summary": "Unable to fetch latest AI news at this time. Our automated system encountered an issue. Please check back later for updates.",
       "source": "System",
       "url": "https://example.com",
-      "publishedAt": "2026-12-05T09:39:02.137Z"
+      "publishedAt": "2026-12-06T09:19:43.635Z"
     },
     {
-      "id": "stock-fallback-1796463544218",
+      "id": "stock-fallback-1796548785735",
       "topic": "Stock",
       "title": "Stock News Update",
       "summary": "Unable to fetch latest Stock news at this time. Our automated system encountered an issue. Please check back later for updates.",
       "source": "System",
       "url": "https://example.com",
-      "publishedAt": "2026-12-05T09:39:04.218Z"
+      "publishedAt": "2026-12-06T09:19:45.735Z"
     },
     {
-      "id": "election-fallback-1796463546301",
+      "id": "election-fallback-1796548787825",
       "topic": "Election",
       "title": "Election News Update",
       "summary": "Unable to fetch latest Election news at this time. Our automated system encountered an issue. Please check back later for updates.",
       "source": "System",
       "url": "https://example.com",
-      "publishedAt": "2026-12-05T09:39:06.301Z"
+      "publishedAt": "2026-12-06T09:19:47.825Z"
     }
   ]
 }
